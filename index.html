@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>User Management</h2>
+    <form id="userForm" method="POST" action="add_user.php">
+      <input type="text" name="username" placeholder="Username" required>
+      <input type="password" name="password" placeholder="Password" required>
+      <input type="password" name="cpassword" placeholder="Confirm Password" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <button type="submit">Add User</button>
+    </form>
+
+    <form id="updateForm" method="POST" action="update_user.php">
+      <input type="text" name="username" placeholder="Username to update" required>
+      <input type="password" name="newpassword" placeholder="New Password" required>
+      <button type="submit">Update Password</button>
+    </form>
+
+    <form id="deleteForm" method="POST" action="delete_user.php">
+      <input type="text" name="username" placeholder="Username to delete" required>
+      <button type="submit">Delete User</button>
+    </form>
+  </div>
+</body>
+</html>
